@@ -1,0 +1,23 @@
+# This file configures the workflows to trigger in our Prow jobs.
+# see kubeflow/testing/py/run_e2e_workflow.py
+workflows:
+  - app_dir: kubeflow/kubebench/test/workflows
+    component: workflows
+    name: e2e
+    job_types:
+      - presubmit
+    params:
+      namespace: "kubeflow-test-infra"
+      nfsVolumeClaim: "nfs-external"
+      project: "kubeflow-ci"
+      registry: "gcr.io/kubeflow-ci"
+  - app_dir: kubeflow/kubebench/test/workflows
+    component: workflows
+    name: release
+    job_types:
+      - postsubmit
+    params:
+      namespace: "kubeflow-test-infra"
+      nfsVolumeClaim: "nfs-external"
+      project: "kubeflow-ci"
+      registry: "gcr.io/kubeflow-images-public"

@@ -357,27 +357,6 @@ def main() -> None:
         shutil.rmtree(output)
     output.mkdir(parents=True)
 
-    # Extension to folder name mapping
-    ext_to_folder = {
-        ".py": "python",
-        ".go": "go",
-        ".yaml": "yaml",
-        ".yml": "yaml",
-        ".md": "markdown",
-        ".sh": "shell",
-        ".ts": "typescript",
-        ".tsx": "typescript",
-        ".js": "javascript",
-        ".jsx": "javascript",
-        ".json": "json",
-        ".proto": "protobuf",
-        ".txt": "text",
-        ".css": "css",
-        ".html": "html",
-        "Makefile": "build",
-        "Dockerfile": "build",
-    }
-
     manifest: list[dict] = []
     used_names: set = set()
 
@@ -393,18 +372,11 @@ def main() -> None:
             new_name = f"{stem}_{counter}{ext_s}"
 
         used_names.add(new_name)
-        
-        # Determine subfolder
-        raw_ext = entry["ext"]
-        folder_name = ext_to_folder.get(raw_ext, "other")
-        target_dir = output / folder_name
-        target_dir.mkdir(exist_ok=True)
-        
-        dest = target_dir / new_name
+        dest = output / new_name
         shutil.copy2(entry["full"], dest)
 
         manifest.append({
-            "sampled_filename": f"{folder_name}/{new_name}",
+            "sampled_filename": new_name,
             "original_path": entry["full"],
             "extension": entry["ext"],
             "size_bytes": entry["size"],
@@ -421,8 +393,6 @@ def main() -> None:
     ext_counts: dict[str, int] = defaultdict(int)
     comp_counts: dict[str, int] = defaultdict(int)
     for m in manifest:
-        # Extract extension from filename in manifest if needed, 
-        # but we already have the m["extension"] field.
         ext_counts[m["extension"]] += 1
         comp_counts[m["component"]] += 1
 
@@ -431,13 +401,6 @@ def main() -> None:
     print("┌" + "─" * W + "┐")
     print("│" + "  Kubeflow RAG Mini-Repo — Sampling Summary".center(W) + "│")
     print("├" + "─" * W + "┤")
-    print("│" + f"  Output Root: {str(output)}".ljust(W) + "│")
-    print("├" + "─" * W + "┤")
-    print("│" + "  FOLDERS CREATED:".ljust(W) + "│")
-    active_folders = sorted({ext_to_folder.get(e, "other") for e in ext_counts})
-    for folder in active_folders:
-        print("│" + f"   📂 {folder}/".ljust(W) + "│")
-    print("├" + "─" * W + "┤")
     print("│" + "  BY EXTENSION".ljust(W) + "│")
     print("├" + "─" * W + "┤")
     for ext in sorted(ext_counts, key=lambda e: ext_counts[e], reverse=True):
@@ -445,18 +408,26 @@ def main() -> None:
         line = f"   {label:<14} {ext_counts[ext]:>3} files"
         print("│" + line.ljust(W) + "│")
     print("├" + "─" * W + "┤")
+    print("│" + "  BY COMPONENT".ljust(W) + "│")
+    print("├" + "─" * W + "┤")
+    for comp in sorted(comp_counts, key=lambda c: comp_counts[c], reverse=True):
+        line = f"   {comp:<28} {comp_counts[comp]:>3} files"
+        print("│" + line.ljust(W) + "│")
+    print("├" + "─" * W + "┤")
     total = len(manifest)
     comps = len(comp_counts)
     exts = len(ext_counts)
     print("│" + f"   TOTAL: {total} files | {comps} components | {exts} extensions".ljust(W) + "│")
+    print("│" + f"   Output: {str(output)}".ljust(W) + "│")
     print("└" + "─" * W + "┘")
     print()
 
-    # Show example organized paths
-    print("  Structure Example:")
-    for m in manifest[:5]:
+    # Show some example files
+    print("  Sample files:")
+    for m in manifest[:8]:
         print(f"    • {m['sampled_filename']}")
-    print("    ...")
+    if len(manifest) > 8:
+        print(f"    ... and {len(manifest) - 8} more")
     print()
 
 
