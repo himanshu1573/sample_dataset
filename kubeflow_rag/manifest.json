@@ -1,0 +1,1442 @@
+[
+  {
+    "sampled_filename": "go/main__pipelines__tools__metadatastore-upgrade.go",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines/tools/metadatastore-upgrade/main.go",
+    "extension": ".go",
+    "size_bytes": 4777,
+    "component": "pipelines",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__kfp-tekton__tekton-catalog__any-sequencer.go",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton/tekton-catalog/any-sequencer/main.go",
+    "extension": ".go",
+    "size_bytes": 680,
+    "component": "kfp-tekton",
+    "importance_score": 112
+  },
+  {
+    "sampled_filename": "go/main__arena__cmd__job-monitor.go",
+    "original_path": "/Users/himanshup/KubeFlow/arena/cmd/job-monitor/main.go",
+    "extension": ".go",
+    "size_bytes": 5060,
+    "component": "arena",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__model-registry.go",
+    "original_path": "/Users/himanshup/KubeFlow/model-registry/main.go",
+    "extension": ".go",
+    "size_bytes": 410,
+    "component": "model-registry",
+    "importance_score": 125
+  },
+  {
+    "sampled_filename": "go/main__kfp-tekton-backend__tools__metadatastore-upgrade.go",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton-backend/tools/metadatastore-upgrade/main.go",
+    "extension": ".go",
+    "size_bytes": 4663,
+    "component": "kfp-tekton-backend",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__kfserving-lts__cmd__agent.go",
+    "original_path": "/Users/himanshup/KubeFlow/kfserving-lts/cmd/agent/main.go",
+    "extension": ".go",
+    "size_bytes": 12306,
+    "component": "kfserving-lts",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__katib__hack__swagger.go",
+    "original_path": "/Users/himanshup/KubeFlow/katib/hack/swagger/main.go",
+    "extension": ".go",
+    "size_bytes": 2557,
+    "component": "katib",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__spark-operator__cmd__operator.go",
+    "original_path": "/Users/himanshup/KubeFlow/spark-operator/cmd/operator/main.go",
+    "extension": ".go",
+    "size_bytes": 1290,
+    "component": "spark-operator",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__trainer__cmd__trainer-controller-manager.go",
+    "original_path": "/Users/himanshup/KubeFlow/trainer/cmd/trainer-controller-manager/main.go",
+    "extension": ".go",
+    "size_bytes": 6653,
+    "component": "trainer",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__kfctl__kustomize-fns.go",
+    "original_path": "/Users/himanshup/KubeFlow/kfctl/kustomize-fns/main.go",
+    "extension": ".go",
+    "size_bytes": 4885,
+    "component": "kfctl",
+    "importance_score": 123
+  },
+  {
+    "sampled_filename": "go/main__mxnet-operator__cmd__mxnet-operator.v1.go",
+    "original_path": "/Users/himanshup/KubeFlow/mxnet-operator/cmd/mxnet-operator.v1/main.go",
+    "extension": ".go",
+    "size_bytes": 1340,
+    "component": "mxnet-operator",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/job_controller__common__pkg__controller.v1__common.go",
+    "original_path": "/Users/himanshup/KubeFlow/common/pkg/controller.v1/common/job_controller.go",
+    "extension": ".go",
+    "size_bytes": 9944,
+    "component": "common",
+    "importance_score": 106
+  },
+  {
+    "sampled_filename": "go/main__kubebench__controller__cmd__resource-manager.go",
+    "original_path": "/Users/himanshup/KubeFlow/kubebench/controller/cmd/resource-manager/main.go",
+    "extension": ".go",
+    "size_bytes": 2275,
+    "component": "kubebench",
+    "importance_score": 111
+  },
+  {
+    "sampled_filename": "go/main__pytorch-operator__cmd__pytorch-operator.v1.go",
+    "original_path": "/Users/himanshup/KubeFlow/pytorch-operator/cmd/pytorch-operator.v1/main.go",
+    "extension": ".go",
+    "size_bytes": 1830,
+    "component": "pytorch-operator",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__mpi-operator__cmd__mpi-operator.go",
+    "original_path": "/Users/himanshup/KubeFlow/mpi-operator/cmd/mpi-operator/main.go",
+    "extension": ".go",
+    "size_bytes": 1443,
+    "component": "mpi-operator",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__caffe2-operator__cmd__caffe2-operator.go",
+    "original_path": "/Users/himanshup/KubeFlow/caffe2-operator/cmd/caffe2-operator/main.go",
+    "extension": ".go",
+    "size_bytes": 966,
+    "component": "caffe2-operator",
+    "importance_score": 112
+  },
+  {
+    "sampled_filename": "go/main__chainer-operator__cmd__chainer-operator.go",
+    "original_path": "/Users/himanshup/KubeFlow/chainer-operator/cmd/chainer-operator/main.go",
+    "extension": ".go",
+    "size_bytes": 2772,
+    "component": "chainer-operator",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__dashboard__components__profile-controller.go",
+    "original_path": "/Users/himanshup/KubeFlow/dashboard/components/profile-controller/main.go",
+    "extension": ".go",
+    "size_bytes": 4643,
+    "component": "dashboard",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__code-intelligence__Label_Microservice__go.go",
+    "original_path": "/Users/himanshup/KubeFlow/code-intelligence/Label_Microservice/go/main.go",
+    "extension": ".go",
+    "size_bytes": 3433,
+    "component": "code-intelligence",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__internal-acls__google_groups__cmd.go",
+    "original_path": "/Users/himanshup/KubeFlow/internal-acls/google_groups/cmd/main.go",
+    "extension": ".go",
+    "size_bytes": 10430,
+    "component": "internal-acls",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__fate-operator.go",
+    "original_path": "/Users/himanshup/KubeFlow/fate-operator/main.go",
+    "extension": ".go",
+    "size_bytes": 3394,
+    "component": "fate-operator",
+    "importance_score": 130
+  },
+  {
+    "sampled_filename": "go/main__xgboost-operator__cmd__manager.go",
+    "original_path": "/Users/himanshup/KubeFlow/xgboost-operator/cmd/manager/main.go",
+    "extension": ".go",
+    "size_bytes": 2584,
+    "component": "xgboost-operator",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__metadata__server.go",
+    "original_path": "/Users/himanshup/KubeFlow/metadata/server/main.go",
+    "extension": ".go",
+    "size_bytes": 5043,
+    "component": "metadata",
+    "importance_score": 123
+  },
+  {
+    "sampled_filename": "go/main__katib__hack__swagger__dataset-sampler-repo__kubeflow_rag__go.go",
+    "original_path": "/Users/himanshup/KubeFlow/dataset-sampler-repo/kubeflow_rag/go/main__katib__hack__swagger.go",
+    "extension": ".go",
+    "size_bytes": 2557,
+    "component": "dataset-sampler-repo",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__crd-validation.go",
+    "original_path": "/Users/himanshup/KubeFlow/crd-validation/main.go",
+    "extension": ".go",
+    "size_bytes": 980,
+    "component": "crd-validation",
+    "importance_score": 125
+  },
+  {
+    "sampled_filename": "go/main__testing__go__cmd__prctl.go",
+    "original_path": "/Users/himanshup/KubeFlow/testing/go/cmd/prctl/main.go",
+    "extension": ".go",
+    "size_bytes": 16713,
+    "component": "testing",
+    "importance_score": 111
+  },
+  {
+    "sampled_filename": "go/main__community-infra__tools__cmd.go",
+    "original_path": "/Users/himanshup/KubeFlow/community-infra/tools/cmd/main.go",
+    "extension": ".go",
+    "size_bytes": 4461,
+    "component": "community-infra",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/app__community__generator.go",
+    "original_path": "/Users/himanshup/KubeFlow/community/generator/app.go",
+    "extension": ".go",
+    "size_bytes": 14784,
+    "component": "community",
+    "importance_score": 53
+  },
+  {
+    "sampled_filename": "go/main__pipelines__test__tools__project-cleaner.go",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines/test/tools/project-cleaner/main.go",
+    "extension": ".go",
+    "size_bytes": 8264,
+    "component": "pipelines",
+    "importance_score": 111
+  },
+  {
+    "sampled_filename": "go/main__kfp-tekton__backend__src__cache.go",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton/backend/src/cache/main.go",
+    "extension": ".go",
+    "size_bytes": 4000,
+    "component": "kfp-tekton",
+    "importance_score": 111
+  },
+  {
+    "sampled_filename": "go/main__arena__cmd__arena.go",
+    "original_path": "/Users/himanshup/KubeFlow/arena/cmd/arena/main.go",
+    "extension": ".go",
+    "size_bytes": 1967,
+    "component": "arena",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__model-registry__gorm-gen.go",
+    "original_path": "/Users/himanshup/KubeFlow/model-registry/gorm-gen/main.go",
+    "extension": ".go",
+    "size_bytes": 4965,
+    "component": "model-registry",
+    "importance_score": 123
+  },
+  {
+    "sampled_filename": "go/main__kfp-tekton-backend__test__tools__project-cleaner.go",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton-backend/test/tools/project-cleaner/main.go",
+    "extension": ".go",
+    "size_bytes": 5442,
+    "component": "kfp-tekton-backend",
+    "importance_score": 111
+  },
+  {
+    "sampled_filename": "go/main__kfserving-lts__cmd__manager.go",
+    "original_path": "/Users/himanshup/KubeFlow/kfserving-lts/cmd/manager/main.go",
+    "extension": ".go",
+    "size_bytes": 6716,
+    "component": "kfserving-lts",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__katib__hack__swagger_kubeflow_sdk.go",
+    "original_path": "/Users/himanshup/KubeFlow/katib/hack/swagger_kubeflow_sdk/main.go",
+    "extension": ".go",
+    "size_bytes": 3509,
+    "component": "katib",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "python/ml_pipeline__examples__financial_time_series__tensorflow_model.py",
+    "original_path": "/Users/himanshup/KubeFlow/examples/financial_time_series/tensorflow_model/ml_pipeline.py",
+    "extension": ".py",
+    "size_bytes": 2882,
+    "component": "examples",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "python/setup__fairing.py",
+    "original_path": "/Users/himanshup/KubeFlow/fairing/setup.py",
+    "extension": ".py",
+    "size_bytes": 1348,
+    "component": "fairing",
+    "importance_score": 118
+  },
+  {
+    "sampled_filename": "python/__main____pipelines-components__scripts__generate_readme.py",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines-components/scripts/generate_readme/__main__.py",
+    "extension": ".py",
+    "size_bytes": 310,
+    "component": "pipelines-components",
+    "importance_score": 110
+  },
+  {
+    "sampled_filename": "python/types__sdk__kubeflow__common.py",
+    "original_path": "/Users/himanshup/KubeFlow/sdk/kubeflow/common/types.py",
+    "extension": ".py",
+    "size_bytes": 910,
+    "component": "sdk",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "python/__main____kale__kale__kfserving.py",
+    "original_path": "/Users/himanshup/KubeFlow/kale/kale/kfserving/__main__.py",
+    "extension": ".py",
+    "size_bytes": 1204,
+    "component": "kale",
+    "importance_score": 115
+  },
+  {
+    "sampled_filename": "python/main__mcp-apache-spark-history-server__src__spark_history_mcp__core.py",
+    "original_path": "/Users/himanshup/KubeFlow/mcp-apache-spark-history-server/src/spark_history_mcp/core/main.py",
+    "extension": ".py",
+    "size_bytes": 1511,
+    "component": "mcp-apache-spark-history-server",
+    "importance_score": 109
+  },
+  {
+    "sampled_filename": "python/setup__batch-predict.py",
+    "original_path": "/Users/himanshup/KubeFlow/batch-predict/setup.py",
+    "extension": ".py",
+    "size_bytes": 1533,
+    "component": "batch-predict",
+    "importance_score": 118
+  },
+  {
+    "sampled_filename": "python/pipeline_run_and_wait_kubeflow__manifests__tests.py",
+    "original_path": "/Users/himanshup/KubeFlow/manifests/tests/pipeline_run_and_wait_kubeflow.py",
+    "extension": ".py",
+    "size_bytes": 3189,
+    "component": "manifests",
+    "importance_score": 111
+  },
+  {
+    "sampled_filename": "python/kubeflow-pipeline__docs-agent__pipelines.py",
+    "original_path": "/Users/himanshup/KubeFlow/docs-agent/pipelines/kubeflow-pipeline.py",
+    "extension": ".py",
+    "size_bytes": 16596,
+    "component": "docs-agent",
+    "importance_score": 111
+  },
+  {
+    "sampled_filename": "python/utils__example-seldon__notebooks.py",
+    "original_path": "/Users/himanshup/KubeFlow/example-seldon/notebooks/utils.py",
+    "extension": ".py",
+    "size_bytes": 5398,
+    "component": "example-seldon",
+    "importance_score": 91
+  },
+  {
+    "sampled_filename": "python/nb_to_md__website__scripts.py",
+    "original_path": "/Users/himanshup/KubeFlow/website/scripts/nb_to_md.py",
+    "extension": ".py",
+    "size_bytes": 8962,
+    "component": "website",
+    "importance_score": 51
+  },
+  {
+    "sampled_filename": "python/fast_template__blog___action_files.py",
+    "original_path": "/Users/himanshup/KubeFlow/blog/_action_files/fast_template.py",
+    "extension": ".py",
+    "size_bytes": 1374,
+    "component": "blog",
+    "importance_score": 51
+  },
+  {
+    "sampled_filename": "python/__main____trainer__pkg__initializers__dataset.py",
+    "original_path": "/Users/himanshup/KubeFlow/trainer/pkg/initializers/dataset/__main__.py",
+    "extension": ".py",
+    "size_bytes": 1356,
+    "component": "trainer",
+    "importance_score": 109
+  },
+  {
+    "sampled_filename": "python/io_k8s_api_core_v1_replication_controller_condition__spark-operator__api__python_api__kubeflow_spark_api__models.py",
+    "original_path": "/Users/himanshup/KubeFlow/spark-operator/api/python_api/kubeflow_spark_api/models/io_k8s_api_core_v1_replication_controller_condition.py",
+    "extension": ".py",
+    "size_bytes": 3647,
+    "component": "spark-operator",
+    "importance_score": 101
+  },
+  {
+    "sampled_filename": "python/setup__mpi-operator__sdk__python__v2beta1.py",
+    "original_path": "/Users/himanshup/KubeFlow/mpi-operator/sdk/python/v2beta1/setup.py",
+    "extension": ".py",
+    "size_bytes": 2297,
+    "component": "mpi-operator",
+    "importance_score": 99
+  },
+  {
+    "sampled_filename": "python/apis__testing__project_creation.py",
+    "original_path": "/Users/himanshup/KubeFlow/testing/project_creation/apis.py",
+    "extension": ".py",
+    "size_bytes": 1658,
+    "component": "testing",
+    "importance_score": 106
+  },
+  {
+    "sampled_filename": "python/repo_config__code-intelligence__py__label_microservice.py",
+    "original_path": "/Users/himanshup/KubeFlow/code-intelligence/py/label_microservice/repo_config.py",
+    "extension": ".py",
+    "size_bytes": 2113,
+    "component": "code-intelligence",
+    "importance_score": 100
+  },
+  {
+    "sampled_filename": "python/setup__pytorch-operator__sdk__python.py",
+    "original_path": "/Users/himanshup/KubeFlow/pytorch-operator/sdk/python/setup.py",
+    "extension": ".py",
+    "size_bytes": 2053,
+    "component": "pytorch-operator",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "python/deploy_utils__kfctl__py__kubeflow__kfctl__testing__util.py",
+    "original_path": "/Users/himanshup/KubeFlow/kfctl/py/kubeflow/kfctl/testing/util/deploy_utils.py",
+    "extension": ".py",
+    "size_bytes": 5970,
+    "component": "kfctl",
+    "importance_score": 89
+  },
+  {
+    "sampled_filename": "python/main__xgboost-operator__config__samples__lightgbm-dist.py",
+    "original_path": "/Users/himanshup/KubeFlow/xgboost-operator/config/samples/lightgbm-dist/main.py",
+    "extension": ".py",
+    "size_bytes": 2583,
+    "component": "xgboost-operator",
+    "importance_score": 109
+  },
+  {
+    "sampled_filename": "python/setup__metadata__sdk__python.py",
+    "original_path": "/Users/himanshup/KubeFlow/metadata/sdk/python/setup.py",
+    "extension": ".py",
+    "size_bytes": 1859,
+    "component": "metadata",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "python/deploy_kubeflow__kubebench__test__py__kubebench__test.py",
+    "original_path": "/Users/himanshup/KubeFlow/kubebench/test/py/kubebench/test/deploy_kubeflow.py",
+    "extension": ".py",
+    "size_bytes": 3595,
+    "component": "kubebench",
+    "importance_score": 91
+  },
+  {
+    "sampled_filename": "python/calendar_import__community__calendar.py",
+    "original_path": "/Users/himanshup/KubeFlow/community/calendar/calendar_import.py",
+    "extension": ".py",
+    "size_bytes": 14458,
+    "component": "community",
+    "importance_score": 51
+  },
+  {
+    "sampled_filename": "python/validate_config__internal-acls__github-orgs__manifests.py",
+    "original_path": "/Users/himanshup/KubeFlow/internal-acls/github-orgs/manifests/validate_config.py",
+    "extension": ".py",
+    "size_bytes": 1749,
+    "component": "internal-acls",
+    "importance_score": 100
+  },
+  {
+    "sampled_filename": "python/start-job__mxnet-operator__examples__tune.py",
+    "original_path": "/Users/himanshup/KubeFlow/mxnet-operator/examples/tune/start-job.py",
+    "extension": ".py",
+    "size_bytes": 1470,
+    "component": "mxnet-operator",
+    "importance_score": 45
+  },
+  {
+    "sampled_filename": "python/sample_kubeflow__dataset-sampler-repo.py",
+    "original_path": "/Users/himanshup/KubeFlow/dataset-sampler-repo/sample_kubeflow.py",
+    "extension": ".py",
+    "size_bytes": 15777,
+    "component": "dataset-sampler-repo",
+    "importance_score": 58
+  },
+  {
+    "sampled_filename": "python/update-manifests-images__dashboard__releasing.py",
+    "original_path": "/Users/himanshup/KubeFlow/dashboard/releasing/update-manifests-images.py",
+    "extension": ".py",
+    "size_bytes": 3947,
+    "component": "dashboard",
+    "importance_score": 51
+  },
+  {
+    "sampled_filename": "python/executor_main__pipelines__sdk__python__kfp__dsl.py",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines/sdk/python/kfp/dsl/executor_main.py",
+    "extension": ".py",
+    "size_bytes": 3801,
+    "component": "pipelines",
+    "importance_score": 106
+  },
+  {
+    "sampled_filename": "python/main__katib__cmd__suggestion__skopt__v1beta1.py",
+    "original_path": "/Users/himanshup/KubeFlow/katib/cmd/suggestion/skopt/v1beta1/main.py",
+    "extension": ".py",
+    "size_bytes": 1387,
+    "component": "katib",
+    "importance_score": 106
+  },
+  {
+    "sampled_filename": "python/main__kfp-tekton-backend__sdk__python__tests__compiler.py",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton-backend/sdk/python/tests/compiler/main.py",
+    "extension": ".py",
+    "size_bytes": 1211,
+    "component": "kfp-tekton-backend",
+    "importance_score": 106
+  },
+  {
+    "sampled_filename": "python/__main____kfserving-lts__python__xgbserver__xgbserver.py",
+    "original_path": "/Users/himanshup/KubeFlow/kfserving-lts/python/xgbserver/xgbserver/__main__.py",
+    "extension": ".py",
+    "size_bytes": 1884,
+    "component": "kfserving-lts",
+    "importance_score": 109
+  },
+  {
+    "sampled_filename": "python/trust_manager__model-registry__clients__python__src__model_registry__signing.py",
+    "original_path": "/Users/himanshup/KubeFlow/model-registry/clients/python/src/model_registry/signing/trust_manager.py",
+    "extension": ".py",
+    "size_bytes": 14096,
+    "component": "model-registry",
+    "importance_score": 94
+  },
+  {
+    "sampled_filename": "python/main__kfp-tekton__sdk__python__kfp_tekton__compiler.py",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton/sdk/python/kfp_tekton/compiler/main.py",
+    "extension": ".py",
+    "size_bytes": 4279,
+    "component": "kfp-tekton",
+    "importance_score": 106
+  },
+  {
+    "sampled_filename": "python/main__arena__examples__tensorflow__mnist.py",
+    "original_path": "/Users/himanshup/KubeFlow/arena/examples/tensorflow/mnist/main.py",
+    "extension": ".py",
+    "size_bytes": 7900,
+    "component": "arena",
+    "importance_score": 109
+  },
+  {
+    "sampled_filename": "python/example_pipeline__examples__pipelines__github_action.py",
+    "original_path": "/Users/himanshup/KubeFlow/examples/pipelines/github_action/example_pipeline.py",
+    "extension": ".py",
+    "size_bytes": 2333,
+    "component": "examples",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "yaml/app__reporting__collector-app.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/reporting/collector-app/app.yaml",
+    "extension": ".yaml",
+    "size_bytes": 272,
+    "component": "reporting",
+    "importance_score": 40
+  },
+  {
+    "sampled_filename": "yaml/training_operator_job__manifests__tests.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/manifests/tests/training_operator_job.yaml",
+    "extension": ".yaml",
+    "size_bytes": 2576,
+    "component": "manifests",
+    "importance_score": 110
+  },
+  {
+    "sampled_filename": "yaml/kustomization__fate-operator__config__crd.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/fate-operator/config/crd/kustomization.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1155,
+    "component": "fate-operator",
+    "importance_score": 94
+  },
+  {
+    "sampled_filename": "yaml/.pre-commit-config__pipelines-components.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines-components/.pre-commit-config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 3776,
+    "component": "pipelines-components",
+    "importance_score": 107
+  },
+  {
+    "sampled_filename": "yaml/config-management-operator__community-infra__management__instance__configsync.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/community-infra/management/instance/configsync/config-management-operator.yaml",
+    "extension": ".yaml",
+    "size_bytes": 10370,
+    "component": "community-infra",
+    "importance_score": 98
+  },
+  {
+    "sampled_filename": "yaml/.pre-commit-config__mcp-apache-spark-history-server.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/mcp-apache-spark-history-server/.pre-commit-config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1894,
+    "component": "mcp-apache-spark-history-server",
+    "importance_score": 107
+  },
+  {
+    "sampled_filename": "yaml/github_rag_pipeline__docs-agent__pipelines.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/docs-agent/pipelines/github_rag_pipeline.yaml",
+    "extension": ".yaml",
+    "size_bytes": 19932,
+    "component": "docs-agent",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "yaml/3-chainer-operator__chainer-operator__deploy.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/chainer-operator/deploy/3-chainer-operator.yaml",
+    "extension": ".yaml",
+    "size_bytes": 585,
+    "component": "chainer-operator",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "yaml/ambassador-auth-service-config__example-seldon__k8s_serving.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/example-seldon/k8s_serving/ambassador-auth-service-config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 430,
+    "component": "example-seldon",
+    "importance_score": 95
+  },
+  {
+    "sampled_filename": "yaml/prow_config__fairing.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/fairing/prow_config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 290,
+    "component": "fairing",
+    "importance_score": 102
+  },
+  {
+    "sampled_filename": "yaml/.travis__caffe2-operator.yml",
+    "original_path": "/Users/himanshup/KubeFlow/caffe2-operator/.travis.yml",
+    "extension": ".yml",
+    "size_bytes": 1253,
+    "component": "caffe2-operator",
+    "importance_score": 52
+  },
+  {
+    "sampled_filename": "yaml/.pre-commit-config__kale.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/kale/.pre-commit-config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1696,
+    "component": "kale",
+    "importance_score": 107
+  },
+  {
+    "sampled_filename": "yaml/_config__blog.yml",
+    "original_path": "/Users/himanshup/KubeFlow/blog/_config.yml",
+    "extension": ".yml",
+    "size_bytes": 3377,
+    "component": "blog",
+    "importance_score": 107
+  },
+  {
+    "sampled_filename": "yaml/.pre-commit-config__sdk.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/sdk/.pre-commit-config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 494,
+    "component": "sdk",
+    "importance_score": 102
+  },
+  {
+    "sampled_filename": "yaml/crd-validation__crd-validation__examples__tfjob.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/crd-validation/examples/tfjob/crd-validation.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1128,
+    "component": "crd-validation",
+    "importance_score": 39
+  },
+  {
+    "sampled_filename": "yaml/linter_config__common.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/common/linter_config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1293,
+    "component": "common",
+    "importance_score": 107
+  },
+  {
+    "sampled_filename": "yaml/prow_config__testing.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/testing/prow_config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1241,
+    "component": "testing",
+    "importance_score": 107
+  },
+  {
+    "sampled_filename": "yaml/update-model-pr-pipeline__code-intelligence__tekton__pipelines.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/code-intelligence/tekton/pipelines/update-model-pr-pipeline.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1279,
+    "component": "code-intelligence",
+    "importance_score": 99
+  },
+  {
+    "sampled_filename": "yaml/manager_kfam_patch__dashboard__components__profile-controller__manifests__kustomize__components__kfam.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/dashboard/components/profile-controller/manifests/kustomize/components/kfam/manager_kfam_patch.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1225,
+    "component": "dashboard",
+    "importance_score": 87
+  },
+  {
+    "sampled_filename": "yaml/.pre-commit-config__spark-operator.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/spark-operator/.pre-commit-config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 321,
+    "component": "spark-operator",
+    "importance_score": 102
+  },
+  {
+    "sampled_filename": "yaml/.pre-commit-config__trainer.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/trainer/.pre-commit-config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1132,
+    "component": "trainer",
+    "importance_score": 107
+  },
+  {
+    "sampled_filename": "yaml/prow_config__examples.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/examples/prow_config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 1261,
+    "component": "examples",
+    "importance_score": 107
+  },
+  {
+    "sampled_filename": "yaml/example-maintainers__internal-acls__google_groups__groups.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/internal-acls/google_groups/groups/example-maintainers.yaml",
+    "extension": ".yaml",
+    "size_bytes": 425,
+    "component": "internal-acls",
+    "importance_score": 104
+  },
+  {
+    "sampled_filename": "yaml/prow_config__xgboost-operator.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/xgboost-operator/prow_config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 618,
+    "component": "xgboost-operator",
+    "importance_score": 102
+  },
+  {
+    "sampled_filename": "yaml/prow_config__kubebench.yaml",
+    "original_path": "/Users/himanshup/KubeFlow/kubebench/prow_config.yaml",
+    "extension": ".yaml",
+    "size_bytes": 685,
+    "component": "kubebench",
+    "importance_score": 102
+  },
+  {
+    "sampled_filename": "markdown/README__notebooks.md",
+    "original_path": "/Users/himanshup/KubeFlow/notebooks/README.md",
+    "extension": ".md",
+    "size_bytes": 2405,
+    "component": "notebooks",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__kubeflow.md",
+    "original_path": "/Users/himanshup/KubeFlow/kubeflow/README.md",
+    "extension": ".md",
+    "size_bytes": 5176,
+    "component": "kubeflow",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__frontend.md",
+    "original_path": "/Users/himanshup/KubeFlow/frontend/README.md",
+    "extension": ".md",
+    "size_bytes": 4200,
+    "component": "frontend",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__website.md",
+    "original_path": "/Users/himanshup/KubeFlow/website/README.md",
+    "extension": ".md",
+    "size_bytes": 12107,
+    "component": "website",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__batch-predict.md",
+    "original_path": "/Users/himanshup/KubeFlow/batch-predict/README.md",
+    "extension": ".md",
+    "size_bytes": 1212,
+    "component": "batch-predict",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__reporting.md",
+    "original_path": "/Users/himanshup/KubeFlow/reporting/README.md",
+    "extension": ".md",
+    "size_bytes": 2256,
+    "component": "reporting",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/MAINTAINERS__community.md",
+    "original_path": "/Users/himanshup/KubeFlow/community/MAINTAINERS.md",
+    "extension": ".md",
+    "size_bytes": 1293,
+    "component": "community",
+    "importance_score": 115
+  },
+  {
+    "sampled_filename": "markdown/README__mpi-operator.md",
+    "original_path": "/Users/himanshup/KubeFlow/mpi-operator/README.md",
+    "extension": ".md",
+    "size_bytes": 8375,
+    "component": "mpi-operator",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__manifests.md",
+    "original_path": "/Users/himanshup/KubeFlow/manifests/README.md",
+    "extension": ".md",
+    "size_bytes": 36311,
+    "component": "manifests",
+    "importance_score": 100
+  },
+  {
+    "sampled_filename": "markdown/README__blog.md",
+    "original_path": "/Users/himanshup/KubeFlow/blog/README.md",
+    "extension": ".md",
+    "size_bytes": 4790,
+    "component": "blog",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__pipelines-components.md",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines-components/README.md",
+    "extension": ".md",
+    "size_bytes": 7519,
+    "component": "pipelines-components",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__mcp-apache-spark-history-server.md",
+    "original_path": "/Users/himanshup/KubeFlow/mcp-apache-spark-history-server/README.md",
+    "extension": ".md",
+    "size_bytes": 15309,
+    "component": "mcp-apache-spark-history-server",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__pytorch-operator.md",
+    "original_path": "/Users/himanshup/KubeFlow/pytorch-operator/README.md",
+    "extension": ".md",
+    "size_bytes": 4483,
+    "component": "pytorch-operator",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__sdk.md",
+    "original_path": "/Users/himanshup/KubeFlow/sdk/README.md",
+    "extension": ".md",
+    "size_bytes": 9902,
+    "component": "sdk",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__metadata.md",
+    "original_path": "/Users/himanshup/KubeFlow/metadata/README.md",
+    "extension": ".md",
+    "size_bytes": 1783,
+    "component": "metadata",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "markdown/README__docs-agent.md",
+    "original_path": "/Users/himanshup/KubeFlow/docs-agent/README.md",
+    "extension": ".md",
+    "size_bytes": 20586,
+    "component": "docs-agent",
+    "importance_score": 100
+  },
+  {
+    "sampled_filename": "markdown/operator__kfctl.md",
+    "original_path": "/Users/himanshup/KubeFlow/kfctl/operator.md",
+    "extension": ".md",
+    "size_bytes": 12504,
+    "component": "kfctl",
+    "importance_score": 110
+  },
+  {
+    "sampled_filename": "markdown/README__kale.md",
+    "original_path": "/Users/himanshup/KubeFlow/kale/README.md",
+    "extension": ".md",
+    "size_bytes": 8906,
+    "component": "kale",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "shell/kfctl-util__chainer-operator__scripts.sh",
+    "original_path": "/Users/himanshup/KubeFlow/chainer-operator/scripts/kfctl-util.sh",
+    "extension": ".sh",
+    "size_bytes": 1447,
+    "component": "chainer-operator",
+    "importance_score": 81
+  },
+  {
+    "sampled_filename": "shell/create_demo__example-seldon__scripts.sh",
+    "original_path": "/Users/himanshup/KubeFlow/example-seldon/scripts/create_demo.sh",
+    "extension": ".sh",
+    "size_bytes": 2651,
+    "component": "example-seldon",
+    "importance_score": 41
+  },
+  {
+    "sampled_filename": "shell/generate-apidoc__common__hack.sh",
+    "original_path": "/Users/himanshup/KubeFlow/common/hack/generate-apidoc.sh",
+    "extension": ".sh",
+    "size_bytes": 1081,
+    "component": "common",
+    "importance_score": 96
+  },
+  {
+    "sampled_filename": "shell/update-codegen__caffe2-operator__hack.sh",
+    "original_path": "/Users/himanshup/KubeFlow/caffe2-operator/hack/update-codegen.sh",
+    "extension": ".sh",
+    "size_bytes": 1459,
+    "component": "caffe2-operator",
+    "importance_score": 41
+  },
+  {
+    "sampled_filename": "shell/update-codegen__mxnet-operator__hack.sh",
+    "original_path": "/Users/himanshup/KubeFlow/mxnet-operator/hack/update-codegen.sh",
+    "extension": ".sh",
+    "size_bytes": 3305,
+    "component": "mxnet-operator",
+    "importance_score": 41
+  },
+  {
+    "sampled_filename": "shell/kfp_nb_to_md__website__scripts.sh",
+    "original_path": "/Users/himanshup/KubeFlow/website/scripts/kfp_nb_to_md.sh",
+    "extension": ".sh",
+    "size_bytes": 897,
+    "component": "website",
+    "importance_score": 36
+  },
+  {
+    "sampled_filename": "shell/prod_env__reporting.sh",
+    "original_path": "/Users/himanshup/KubeFlow/reporting/prod_env.sh",
+    "extension": ".sh",
+    "size_bytes": 456,
+    "component": "reporting",
+    "importance_score": 43
+  },
+  {
+    "sampled_filename": "shell/e2e__fairing__tests.sh",
+    "original_path": "/Users/himanshup/KubeFlow/fairing/tests/e2e.sh",
+    "extension": ".sh",
+    "size_bytes": 271,
+    "component": "fairing",
+    "importance_score": 36
+  },
+  {
+    "sampled_filename": "shell/create_context__community-infra__management__hack.sh",
+    "original_path": "/Users/himanshup/KubeFlow/community-infra/management/hack/create_context.sh",
+    "extension": ".sh",
+    "size_bytes": 755,
+    "component": "community-infra",
+    "importance_score": 30
+  },
+  {
+    "sampled_filename": "shell/deploy-pipeline-lite__kfp-tekton-backend__test.sh",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton-backend/test/deploy-pipeline-lite.sh",
+    "extension": ".sh",
+    "size_bytes": 5386,
+    "component": "kfp-tekton-backend",
+    "importance_score": 101
+  },
+  {
+    "sampled_filename": "typescript/LineageApi__frontend__src__mlmd.ts",
+    "original_path": "/Users/himanshup/KubeFlow/frontend/src/mlmd/LineageApi.ts",
+    "extension": ".ts",
+    "size_bytes": 2924,
+    "component": "frontend",
+    "importance_score": 92
+  },
+  {
+    "sampled_filename": "typescript/domain-checker__pipelines__frontend__server__handlers.ts",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines/frontend/server/handlers/domain-checker.ts",
+    "extension": ".ts",
+    "size_bytes": 1063,
+    "component": "pipelines",
+    "importance_score": 101
+  },
+  {
+    "sampled_filename": "typescript/mcpServerCatalogTypes__model-registry__clients__ui__frontend__src__app.ts",
+    "original_path": "/Users/himanshup/KubeFlow/model-registry/clients/ui/frontend/src/app/mcpServerCatalogTypes.ts",
+    "extension": ".ts",
+    "size_bytes": 1990,
+    "component": "model-registry",
+    "importance_score": 84
+  },
+  {
+    "sampled_filename": "typescript/mock-api-server__kfp-tekton__frontend__mock-backend.ts",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton/frontend/mock-backend/mock-api-server.ts",
+    "extension": ".ts",
+    "size_bytes": 2280,
+    "component": "kfp-tekton",
+    "importance_score": 95
+  },
+  {
+    "sampled_filename": "typescript/main__katib__pkg__ui__v1beta1__frontend__src.ts",
+    "original_path": "/Users/himanshup/KubeFlow/katib/pkg/ui/v1beta1/frontend/src/main.ts",
+    "extension": ".ts",
+    "size_bytes": 375,
+    "component": "katib",
+    "importance_score": 91
+  },
+  {
+    "sampled_filename": "typescript/main-page.component__dashboard__components__centraldashboard-angular__frontend__src__app__pages__main-page.ts",
+    "original_path": "/Users/himanshup/KubeFlow/dashboard/components/centraldashboard-angular/frontend/src/app/pages/main-page/main-page.component.ts",
+    "extension": ".ts",
+    "size_bytes": 4112,
+    "component": "dashboard",
+    "importance_score": 95
+  },
+  {
+    "sampled_filename": "typescript/main__kfserving-lts__web-app__frontend__src.ts",
+    "original_path": "/Users/himanshup/KubeFlow/kfserving-lts/web-app/frontend/src/main.ts",
+    "extension": ".ts",
+    "size_bytes": 372,
+    "component": "kfserving-lts",
+    "importance_score": 96
+  },
+  {
+    "sampled_filename": "typescript/server__metadata__frontend__server.ts",
+    "original_path": "/Users/himanshup/KubeFlow/metadata/frontend/server/server.ts",
+    "extension": ".ts",
+    "size_bytes": 4086,
+    "component": "metadata",
+    "importance_score": 95
+  },
+  {
+    "sampled_filename": "json/tsconfig__frontend.json",
+    "original_path": "/Users/himanshup/KubeFlow/frontend/tsconfig.json",
+    "extension": ".json",
+    "size_bytes": 917,
+    "component": "frontend",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "json/repository-comments__community__devstats__config__grafana__dashboards__kubeflow.json",
+    "original_path": "/Users/himanshup/KubeFlow/community/devstats/config/grafana/dashboards/kubeflow/repository-comments.json",
+    "extension": ".json",
+    "size_bytes": 8108,
+    "component": "community",
+    "importance_score": 16
+  },
+  {
+    "sampled_filename": "json/inferenceconfig__examples__pipelines__azurepipeline__code__deploy.json",
+    "original_path": "/Users/himanshup/KubeFlow/examples/pipelines/azurepipeline/code/deploy/inferenceconfig.json",
+    "extension": ".json",
+    "size_bytes": 254,
+    "component": "examples",
+    "importance_score": 68
+  },
+  {
+    "sampled_filename": "json/serving_r_model__example-seldon__k8s_serving.json",
+    "original_path": "/Users/himanshup/KubeFlow/example-seldon/k8s_serving/serving_r_model.json",
+    "extension": ".json",
+    "size_bytes": 1997,
+    "component": "example-seldon",
+    "importance_score": 83
+  },
+  {
+    "sampled_filename": "json/controller.image__code-intelligence__Label_Microservice__go.json",
+    "original_path": "/Users/himanshup/KubeFlow/code-intelligence/Label_Microservice/go/controller.image.json",
+    "extension": ".json",
+    "size_bytes": 218,
+    "component": "code-intelligence",
+    "importance_score": 87
+  },
+  {
+    "sampled_filename": "json/package-lock__testing.json",
+    "original_path": "/Users/himanshup/KubeFlow/testing/package-lock.json",
+    "extension": ".json",
+    "size_bytes": 19687,
+    "component": "testing",
+    "importance_score": 40
+  },
+  {
+    "sampled_filename": "protobuf/metadata_store_service__frontend__proto__ml_metadata__proto.proto",
+    "original_path": "/Users/himanshup/KubeFlow/frontend/proto/ml_metadata/proto/metadata_store_service.proto",
+    "extension": ".proto",
+    "size_bytes": 30976,
+    "component": "frontend",
+    "importance_score": 81
+  },
+  {
+    "sampled_filename": "protobuf/kubernetes_executor_config__pipelines__kubernetes_platform__proto.proto",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines/kubernetes_platform/proto/kubernetes_executor_config.proto",
+    "extension": ".proto",
+    "size_bytes": 12111,
+    "component": "pipelines",
+    "importance_score": 97
+  },
+  {
+    "sampled_filename": "protobuf/pipeline__kfp-tekton__backend__api__v1.proto",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton/backend/api/v1/pipeline.proto",
+    "extension": ".proto",
+    "size_bytes": 12415,
+    "component": "kfp-tekton",
+    "importance_score": 96
+  },
+  {
+    "sampled_filename": "protobuf/pipeline__kfp-tekton-backend__backend__api.proto",
+    "original_path": "/Users/himanshup/KubeFlow/kfp-tekton-backend/backend/api/pipeline.proto",
+    "extension": ".proto",
+    "size_bytes": 8273,
+    "component": "kfp-tekton-backend",
+    "importance_score": 102
+  },
+  {
+    "sampled_filename": "protobuf/api__metadata__api.proto",
+    "original_path": "/Users/himanshup/KubeFlow/metadata/api/api.proto",
+    "extension": ".proto",
+    "size_bytes": 5823,
+    "component": "metadata",
+    "importance_score": 103
+  },
+  {
+    "sampled_filename": "text/boilerplate.go__fate-operator__hack.txt",
+    "original_path": "/Users/himanshup/KubeFlow/fate-operator/hack/boilerplate.go.txt",
+    "extension": ".txt",
+    "size_bytes": 531,
+    "component": "fate-operator",
+    "importance_score": 28
+  },
+  {
+    "sampled_filename": "text/tensorflow-model-config-file__arena__samples.txt",
+    "original_path": "/Users/himanshup/KubeFlow/arena/samples/tensorflow-model-config-file.txt",
+    "extension": ".txt",
+    "size_bytes": 205,
+    "component": "arena",
+    "importance_score": 83
+  },
+  {
+    "sampled_filename": "text/dep__mpi-operator__third_party_licenses.txt",
+    "original_path": "/Users/himanshup/KubeFlow/mpi-operator/third_party_licenses/dep.txt",
+    "extension": ".txt",
+    "size_bytes": 10809,
+    "component": "mpi-operator",
+    "importance_score": 33
+  },
+  {
+    "sampled_filename": "text/requirements__mcp-apache-spark-history-server__examples__integrations__langgraph.txt",
+    "original_path": "/Users/himanshup/KubeFlow/mcp-apache-spark-history-server/examples/integrations/langgraph/requirements.txt",
+    "extension": ".txt",
+    "size_bytes": 440,
+    "component": "mcp-apache-spark-history-server",
+    "importance_score": 61
+  },
+  {
+    "sampled_filename": "css/chatbot__docs-agent__docs_styles.css",
+    "original_path": "/Users/himanshup/KubeFlow/docs-agent/docs_styles/chatbot.css",
+    "extension": ".css",
+    "size_bytes": 18476,
+    "component": "docs-agent",
+    "importance_score": 33
+  },
+  {
+    "sampled_filename": "css/index__kale__labextension__style.css",
+    "original_path": "/Users/himanshup/KubeFlow/kale/labextension/style/index.css",
+    "extension": ".css",
+    "size_bytes": 13454,
+    "component": "kale",
+    "importance_score": 27
+  },
+  {
+    "sampled_filename": "html/pipelines-compatibility__website__layouts__shortcodes.html",
+    "original_path": "/Users/himanshup/KubeFlow/website/layouts/shortcodes/pipelines-compatibility.html",
+    "extension": ".html",
+    "size_bytes": 430,
+    "component": "website",
+    "importance_score": 82
+  },
+  {
+    "sampled_filename": "html/index__blog.html",
+    "original_path": "/Users/himanshup/KubeFlow/blog/index.html",
+    "extension": ".html",
+    "size_bytes": 352,
+    "component": "blog",
+    "importance_score": 35
+  },
+  {
+    "sampled_filename": "build/Makefile__manifests__applications__kserve",
+    "original_path": "/Users/himanshup/KubeFlow/manifests/applications/kserve/Makefile",
+    "extension": "Makefile",
+    "size_bytes": 2152,
+    "component": "manifests",
+    "importance_score": 77
+  },
+  {
+    "sampled_filename": "build/Makefile__internal-acls__google_groups",
+    "original_path": "/Users/himanshup/KubeFlow/internal-acls/google_groups/Makefile",
+    "extension": "Makefile",
+    "size_bytes": 1185,
+    "component": "internal-acls",
+    "importance_score": 83
+  },
+  {
+    "sampled_filename": "build/Makefile__spark-operator",
+    "original_path": "/Users/himanshup/KubeFlow/spark-operator/Makefile",
+    "extension": "Makefile",
+    "size_bytes": 15257,
+    "component": "spark-operator",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "build/Makefile__pipelines-components",
+    "original_path": "/Users/himanshup/KubeFlow/pipelines-components/Makefile",
+    "extension": "Makefile",
+    "size_bytes": 5537,
+    "component": "pipelines-components",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "build/Makefile__kfctl",
+    "original_path": "/Users/himanshup/KubeFlow/kfctl/Makefile",
+    "extension": "Makefile",
+    "size_bytes": 12796,
+    "component": "kfctl",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "build/Makefile__xgboost-operator",
+    "original_path": "/Users/himanshup/KubeFlow/xgboost-operator/Makefile",
+    "extension": "Makefile",
+    "size_bytes": 1817,
+    "component": "xgboost-operator",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "build/Makefile__fate-operator",
+    "original_path": "/Users/himanshup/KubeFlow/fate-operator/Makefile",
+    "extension": "Makefile",
+    "size_bytes": 2186,
+    "component": "fate-operator",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "build/Makefile__sdk",
+    "original_path": "/Users/himanshup/KubeFlow/sdk/Makefile",
+    "extension": "Makefile",
+    "size_bytes": 5301,
+    "component": "sdk",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "build/Dockerfile__trainer__cmd__data_cache",
+    "original_path": "/Users/himanshup/KubeFlow/trainer/cmd/data_cache/Dockerfile",
+    "extension": "Dockerfile",
+    "size_bytes": 1277,
+    "component": "trainer",
+    "importance_score": 82
+  },
+  {
+    "sampled_filename": "build/Dockerfile__fairing",
+    "original_path": "/Users/himanshup/KubeFlow/fairing/Dockerfile",
+    "extension": "Dockerfile",
+    "size_bytes": 2103,
+    "component": "fairing",
+    "importance_score": 95
+  },
+  {
+    "sampled_filename": "build/Dockerfile__pytorch-operator",
+    "original_path": "/Users/himanshup/KubeFlow/pytorch-operator/Dockerfile",
+    "extension": "Dockerfile",
+    "size_bytes": 481,
+    "component": "pytorch-operator",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "build/Dockerfile__chainer-operator",
+    "original_path": "/Users/himanshup/KubeFlow/chainer-operator/Dockerfile",
+    "extension": "Dockerfile",
+    "size_bytes": 1016,
+    "component": "chainer-operator",
+    "importance_score": 95
+  },
+  {
+    "sampled_filename": "build/Dockerfile__mxnet-operator",
+    "original_path": "/Users/himanshup/KubeFlow/mxnet-operator/Dockerfile",
+    "extension": "Dockerfile",
+    "size_bytes": 265,
+    "component": "mxnet-operator",
+    "importance_score": 90
+  },
+  {
+    "sampled_filename": "build/Dockerfile__kubebench__controller",
+    "original_path": "/Users/himanshup/KubeFlow/kubebench/controller/Dockerfile",
+    "extension": "Dockerfile",
+    "size_bytes": 237,
+    "component": "kubebench",
+    "importance_score": 83
+  },
+  {
+    "sampled_filename": "build/Dockerfile__examples__xgboost_ames_housing",
+    "original_path": "/Users/himanshup/KubeFlow/examples/xgboost_ames_housing/Dockerfile",
+    "extension": "Dockerfile",
+    "size_bytes": 1169,
+    "component": "examples",
+    "importance_score": 88
+  },
+  {
+    "sampled_filename": "build/Dockerfile__katib__cmd__ui__v1beta1",
+    "original_path": "/Users/himanshup/KubeFlow/katib/cmd/ui/v1beta1/Dockerfile",
+    "extension": "Dockerfile",
+    "size_bytes": 2143,
+    "component": "katib",
+    "importance_score": 76
+  },
+  {
+    "sampled_filename": "other/OWNERS__marketing-materials",
+    "original_path": "/Users/himanshup/KubeFlow/marketing-materials/OWNERS",
+    "extension": "OWNERS",
+    "size_bytes": 249,
+    "component": "marketing-materials",
+    "importance_score": 65
+  },
+  {
+    "sampled_filename": "markdown/CONTRIBUTING__notebooks.md",
+    "original_path": "/Users/himanshup/KubeFlow/notebooks/CONTRIBUTING.md",
+    "extension": ".md",
+    "size_bytes": 1530,
+    "component": "notebooks",
+    "importance_score": 85
+  },
+  {
+    "sampled_filename": "markdown/CONTRIBUTING__kubeflow.md",
+    "original_path": "/Users/himanshup/KubeFlow/kubeflow/CONTRIBUTING.md",
+    "extension": ".md",
+    "size_bytes": 263,
+    "component": "kubeflow",
+    "importance_score": 80
+  },
+  {
+    "sampled_filename": "go/main__kfserving-lts__cmd__agent__dataset-sampler-repo__kubeflow_rag__go.go",
+    "original_path": "/Users/himanshup/KubeFlow/dataset-sampler-repo/kubeflow_rag/go/main__kfserving-lts__cmd__agent.go",
+    "extension": ".go",
+    "size_bytes": 12306,
+    "component": "dataset-sampler-repo",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "python/batch_prediction_main__batch-predict__kubeflow_batch_predict__dataflow.py",
+    "original_path": "/Users/himanshup/KubeFlow/batch-predict/kubeflow_batch_predict/dataflow/batch_prediction_main.py",
+    "extension": ".py",
+    "size_bytes": 7263,
+    "component": "batch-predict",
+    "importance_score": 115
+  },
+  {
+    "sampled_filename": "go/config__crd-validation__pkg__config.go",
+    "original_path": "/Users/himanshup/KubeFlow/crd-validation/pkg/config/config.go",
+    "extension": ".go",
+    "size_bytes": 2000,
+    "component": "crd-validation",
+    "importance_score": 102
+  },
+  {
+    "sampled_filename": "go/controller_ref_manager__common__pkg__controller.v1__control.go",
+    "original_path": "/Users/himanshup/KubeFlow/common/pkg/controller.v1/control/controller_ref_manager.go",
+    "extension": ".go",
+    "size_bytes": 13742,
+    "component": "common",
+    "importance_score": 106
+  },
+  {
+    "sampled_filename": "go/controller__caffe2-operator__pkg__controller.go",
+    "original_path": "/Users/himanshup/KubeFlow/caffe2-operator/pkg/controller/controller.go",
+    "extension": ".go",
+    "size_bytes": 17858,
+    "component": "caffe2-operator",
+    "importance_score": 112
+  },
+  {
+    "sampled_filename": "markdown/README__community-infra.md",
+    "original_path": "/Users/himanshup/KubeFlow/community-infra/README.md",
+    "extension": ".md",
+    "size_bytes": 3199,
+    "component": "community-infra",
+    "importance_score": 105
+  },
+  {
+    "sampled_filename": "other/LICENSE__reporting",
+    "original_path": "/Users/himanshup/KubeFlow/reporting/LICENSE",
+    "extension": "LICENSE",
+    "size_bytes": 11357,
+    "component": "reporting",
+    "importance_score": 40
+  },
+  {
+    "sampled_filename": "go/main__testing__go__cmd__nomos-wait.go",
+    "original_path": "/Users/himanshup/KubeFlow/testing/go/cmd/nomos-wait/main.go",
+    "extension": ".go",
+    "size_bytes": 1448,
+    "component": "testing",
+    "importance_score": 111
+  },
+  {
+    "sampled_filename": "go/main__code-intelligence__chatbot__cmd.go",
+    "original_path": "/Users/himanshup/KubeFlow/code-intelligence/chatbot/cmd/main.go",
+    "extension": ".go",
+    "size_bytes": 1176,
+    "component": "code-intelligence",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__model-registry__cmd__csi.go",
+    "original_path": "/Users/himanshup/KubeFlow/model-registry/cmd/csi/main.go",
+    "extension": ".go",
+    "size_bytes": 1343,
+    "component": "model-registry",
+    "importance_score": 117
+  },
+  {
+    "sampled_filename": "go/main__kfserving-lts__cmd__spec-gen.go",
+    "original_path": "/Users/himanshup/KubeFlow/kfserving-lts/cmd/spec-gen/main.go",
+    "extension": ".go",
+    "size_bytes": 2367,
+    "component": "kfserving-lts",
+    "importance_score": 117
+  }
+]
